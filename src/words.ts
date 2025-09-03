@@ -1,0 +1,22 @@
+export const dictionary = [
+    "apple", "beach", "candy", "dance", "eagle", "fable", "grape", "heart", "ideal", "jelly",
+    "karma", "lemon", "mango", "night", "ocean", "party", "queen", "river", "sugar", "tiger",
+    "ultra", "vivid", "wheat", "xenon", "yacht", "zebra", "actor", "bingo", "cabin", "delta",
+    "ember", "flame", "globe", "hover", "input", "joker", "knife", "light", "magic", "novel",
+    "orbit", "pride", "query", "robot", "spice", "trend", "union", "vigor", "woven", "xylem",
+    "young", "zesty", "abide", "brave", "crane", "drift", "enter", "frost", "giant", "honor",
+    "ivory", "judge", "knock", "laser", "mimic", "noble", "oasis", "plume", "quilt", "reign",
+    "salad", "trace", "unite", "vapor", "whale", "xerox", "yield", "zonal", "align", "blush",
+    "creek", "dwarf", "evoke", "fancy", "grasp", "haste", "inlet", "jumpy", "kneel", "lodge",
+    "mirth", "nerve", "optic", "peace", "quirk", "raven", "sheep", "thief", "ulcer", "vixen",
+    "adore", "badge", "climb", "dizzy", "eager", "faith", "glory", "hatch", "image", "jolly",
+    "knees", "lunar", "march", "ninth", "overt", "piano", "quake", "risky", "shore", "treat",
+    "upset", "vocal", "witty", "xenia", "yearn", "zones", "amber", "baker", "chess", "dodge",
+    "earth", "flock", "gloom", "honey", "irony", "jewel", "kings", "liver", "motel", "nurse",
+    "ounce", "punch", "quota", "ridge", "sandy", "tough", "usage", "valid", "weary", "xylos",
+    "youth", "zeros", "angel", "beard", "clash", "draft", "elite", "fancy", "grill", "house",
+    "input", "jokes", "knots", "leads", "minor", "naked", "opera", "press", "quiet", "rocks",
+    "smile", "train", "urban", "value", "winds", "xeric", "yield", "zebra", "armed", "blaze",
+    "crush", "dwell", "eject", "flirt", "grind", "haste", "ivies", "jumps", "kayak", "latch",
+    "miles", "noble", "ocean", "pills", "rider", "safer", "theme", "tides", "upper", "vases"
+];
